@@ -4,6 +4,9 @@
   "after_dependencies": [
     "ai_task"
   ],
+  "categories": [
+    "vehicles_transport.cars_evs"
+  ],
   "codeowners": [
     "@Kogoro"
   ],
